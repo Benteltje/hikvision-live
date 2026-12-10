@@ -1,0 +1,13 @@
+{
+  "domain": "hikvision_live",
+  "name": "Hikvision Live View",
+  "codeowners": ["@Benteltje"],
+  "config_flow": true,
+  "dependencies": ["http", "stream"],
+  "documentation": "https://github.com/Benteltje/hikvision-live",
+  "integration_type": "hub",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/Benteltje/hikvision-live/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

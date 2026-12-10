@@ -1,0 +1,52 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to the Hikvision device",
+        "description": "Enter the address of the camera or recorder and an account that can read the live stream and the snapshots.",
+        "data": {
+          "host": "Host or IP address",
+          "port": "HTTP port",
+          "username": "User name",
+          "password": "Password",
+          "use_ssl": "Use HTTPS",
+          "verify_ssl": "Verify the HTTPS certificate"
+        },
+        "data_description": {
+          "host": "For example 192.168.1.64. You can also paste an address with a port.",
+          "verify_ssl": "Turn this off when the camera uses a self-signed certificate."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot reach the device. Check the address, the port and the network.",
+      "invalid_auth": "The device rejected the user name or the password.",
+      "unknown": "Unexpected error. Check the Home Assistant log."
+    },
+    "abort": {
+      "already_configured": "This device is already set up."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Hikvision options",
+        "data": {
+          "stream": "Stream for the live view",
+          "rtsp_port": "RTSP port"
+        },
+        "data_description": {
+          "rtsp_port": "The RTSP port of the device. The usual value is 554."
+        }
+      }
+    }
+  },
+  "selector": {
+    "stream": {
+      "options": {
+        "main": "Main stream (high quality)",
+        "sub": "Sub stream (low bandwidth)"
+      }
+    }
+  }
+}
